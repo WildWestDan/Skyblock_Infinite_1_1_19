@@ -1,0 +1,26 @@
+{
+    "display": {
+      "icon": {
+        "id": "minecraft:enchanted_golden_apple"
+      },
+      "title": "SadMilkman",
+      "description": "Pull a SadMilkman and steal an Enchanted Golden Apple.",
+      "show_toast": true,
+      "announce_to_chat": true,
+      "hidden": true
+    },
+    "parent": "minecraft:story/mine_stone",
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:inventory_changed",
+        "conditions": {
+          "items": [
+            {
+              "items": "minecraft:enchanted_golden_apple"
+            }
+          ]
+        }
+      }
+    }
+  }
+  

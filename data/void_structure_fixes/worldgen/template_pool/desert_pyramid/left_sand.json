@@ -1,0 +1,16 @@
+{
+    "name": "void_structure_fixes:desert_pyramid/left_sand",
+    "fallback": "minecraft:empty",
+    "elements": [
+      {
+        "weight": 1,
+        "element": {
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "location": "void_structure_fixes:desert_pyramid/left_sand/variant_01",
+          "processors": "void_structure_fixes:desert_pyramid_archeology"
+        }
+      }
+    ]
+  }
+  

@@ -1,0 +1,31 @@
+{
+    "display":
+    {
+        "icon":{
+            "id": "minecraft:oak_sapling"
+        },
+        "title": {
+            "translate": "Farming"
+        },
+        "description": {
+            "translate": "Collect a sapling or it's game over man!"
+        },
+        "background": "minecraft:block/hay_block_side",
+	    "show_toast": false,
+	    "announce_to_chat": false
+    },
+    "criteria":
+    {
+        "sapling":
+        {
+            "conditions" : {
+                "items": [
+                    {
+                        "items": "#minecraft:saplings"
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    }
+}

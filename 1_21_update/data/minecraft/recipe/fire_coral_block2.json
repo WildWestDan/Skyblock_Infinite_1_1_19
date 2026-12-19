@@ -1,0 +1,23 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients":
+    [
+	{
+	    "item": "minecraft:fire_coral_fan"
+	},
+	{
+	    "item": "minecraft:fire_coral_fan"
+	},
+	{
+	    "item": "minecraft:fire_coral_fan"
+	},
+	{
+	    "item": "minecraft:fire_coral_fan"
+	}
+    ],
+    "result":
+    {
+    "id": "minecraft:fire_coral_block",
+	"count": 1
+    }
+}

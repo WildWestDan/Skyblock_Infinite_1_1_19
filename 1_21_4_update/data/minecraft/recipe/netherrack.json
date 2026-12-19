@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shapeless",
+	"ingredients": 
+	[
+		"minecraft:weeping_vines",
+		"minecraft:weeping_vines",
+		"minecraft:weeping_vines",
+		"minecraft:weeping_vines"
+	],
+	"result": {
+	  "id": "minecraft:netherrack",
+	  "count": 1
+	}
+  }

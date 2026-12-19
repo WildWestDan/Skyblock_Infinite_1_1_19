@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:sulfur",
+    "minecraft:redstone",
+    "minecraft:sulfur",
+    "minecraft:redstone"
+  ],
+  "result": {
+    "id": "minecraft:cinnabar",
+    "count": 4
+  }
+}

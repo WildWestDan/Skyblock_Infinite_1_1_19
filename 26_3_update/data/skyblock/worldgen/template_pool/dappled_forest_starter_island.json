@@ -1,0 +1,14 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "projection": "rigid",
+        "location": "skyblock:starting_islands/dappled_forest_starting_island",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

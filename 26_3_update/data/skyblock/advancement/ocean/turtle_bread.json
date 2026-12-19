@@ -1,0 +1,30 @@
+{
+	"parent": "skyblock:ocean/root",
+	"display": {
+		"icon": {
+			"id": "minecraft:turtle_egg"
+		},
+		"title": {
+			"translate": "Turtle Party"
+		},
+		"description": {
+			"translate": "Find a Beach Biome and breed some Turtles."
+		},
+		"frame": "goal"
+	},
+
+	"criteria": {
+		"turtle": {
+			"trigger": "minecraft:bred_animals",
+			"conditions": {
+				"parent": {
+					"type": "minecraft:entity_properties",
+					"entity": "this",
+					"predicate": {
+						"minecraft:entity_type": "minecraft:turtle"
+					}
+				}
+			}
+		}
+	}
+}

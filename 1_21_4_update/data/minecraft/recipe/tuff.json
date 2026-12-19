@@ -1,0 +1,15 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients":
+    [
+	    "minecraft:andesite",
+	    "minecraft:andesite",
+	    "minecraft:iron_nugget",
+	    "minecraft:iron_nugget"
+    ],
+    "result":
+    {
+    	"id": "minecraft:tuff",
+		"count": 4
+	}	
+}

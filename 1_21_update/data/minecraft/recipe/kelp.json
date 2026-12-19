@@ -1,0 +1,23 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients":
+    [
+	{
+	    "item": "minecraft:seagrass"
+	},
+	{
+	    "item": "minecraft:seagrass"
+	},
+	{
+	    "item": "minecraft:seagrass"
+	},
+	{
+	    "item": "minecraft:seagrass"
+	}
+    ],
+    "result":
+    {
+    "id": "minecraft:kelp",
+	"count": 1
+    }
+}

@@ -1,0 +1,77 @@
+{
+    "display":
+    {
+        "icon": {"id": "minecraft:oak_log"},
+        "title": {"translate": "Log Collector"},
+        "description": {"translate": "Obtain 64 logs of every type."}
+    },
+    "parent": "skyblock:collector/root",
+    "criteria":
+    {
+        "log0":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:oak_log"],"count": 64}]}
+        },
+        "log1":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:spruce_log"],"count": 64}]}
+        },
+        "log2":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:birch_log"],"count": 64}]}
+        },
+        "log3":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:jungle_log"],"count": 64}]}
+        },
+        "log4":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:acacia_log"],"count": 64}]}
+        },
+        "log5":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:dark_oak_log"],"count": 64}]}
+        },
+        "log6":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:crimson_stem"],"count": 64}]}
+        },
+        "log7":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:warped_stem"],"count": 64}]}
+        },
+        "log8":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:mangrove_log"],"count": 64}]}
+        },
+        "log9":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:cherry_log"],"count": 64}]}
+        },
+        "log10":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:pale_oak_log"],"count": 64}]}
+        },
+        "log11":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:poplar_log"],"count": 64}]}
+        },
+        "log12":
+        {
+            "trigger": "minecraft:inventory_changed",
+            "conditions" : {"items": [{"items": ["minecraft:bamboo_block"],"count": 64}]}
+        }
+    }
+}

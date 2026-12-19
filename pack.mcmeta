@@ -1,0 +1,107 @@
+{
+    "pack":
+    {
+        "pack_format": 121,
+        "description": "Skyblock Infinite datapack version 1.1.19! Updated and maintained by Dr.Trog.",
+        "supported_formats": {
+            "min_inclusive": 15,
+            "max_inclusive": 121
+        },
+        "min_format": 15,
+        "max_format": 121
+    },
+    "overlays": {
+        "entries": [
+            {
+                "formats": {
+                    "min_inclusive": 26,
+                    "max_inclusive": 121
+                },
+                "directory": "1_20_3_update",
+                "min_format": 26,
+                "max_format": 121
+            },
+            {
+                "formats": {
+                    "min_inclusive": 29,
+                    "max_inclusive": 121
+                },
+                "directory": "1_20_5_update",
+                "min_format": 29,
+                "max_format": 121
+            },
+            {
+                "formats": {
+                    "min_inclusive": 48,
+                    "max_inclusive": 121
+                },
+                "directory": "1_21_update",
+                "min_format": 48,
+                "max_format": 121
+            },
+            {
+                "formats": {
+                    "min_inclusive": 59,
+                    "max_inclusive": 121
+                },
+                "directory": "1_21_4_update",
+                "min_format": 59,
+                "max_format": 121
+            },
+            {
+                "formats": {
+                    "min_inclusive": 71,
+                    "max_inclusive": 121
+                },
+                "directory": "1_21_5_update",
+                "min_format": 71,
+                "max_format": 121
+            },
+            {
+                "formats": {
+                    "min_inclusive": 88,
+                    "max_inclusive": 121
+                },
+                "directory": "1_21_9_update",
+                "min_format": 88,
+                "max_format": 121
+            },
+            {
+                "formats": {
+                    "min_inclusive": 94,
+                    "max_inclusive": 121
+                },
+                "directory": "1_21_11_update",
+                "min_format": 94,
+                "max_format": 121
+            },
+            {
+                "formats": {
+                    "min_inclusive": 101,
+                    "max_inclusive": 121
+                },
+                "directory": "26_1_update",
+                "min_format": 101,
+                "max_format": 121
+            },
+            {
+                "formats": {
+                    "min_inclusive": 107,
+                    "max_inclusive": 121
+                },
+                "directory": "26_2_update",
+                "min_format": 107,
+                "max_format": 121
+            },
+            {
+                "formats": {
+                    "min_inclusive": 121,
+                    "max_inclusive": 121
+                },
+                "directory": "26_3_update",
+                "min_format": 121,
+                "max_format": 121
+            }
+        ]
+    }
+}

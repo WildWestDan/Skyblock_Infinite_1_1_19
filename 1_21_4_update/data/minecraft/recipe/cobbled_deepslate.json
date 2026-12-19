@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": 
+  [
+      "minecraft:basalt",
+      "minecraft:basalt",
+      "minecraft:cobblestone",
+      "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "minecraft:cobbled_deepslate",
+    "count": 4
+  }
+}
